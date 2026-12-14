@@ -34,23 +34,16 @@ class OverView(models.Model):
     height_limit = models.CharField(verbose_name="高度制限", max_length=32, blank=True, null=True)
     required_parking = models.CharField(verbose_name="必要駐車場台数", max_length=32, blank=True, null=True)
     # 設備概要
-    private_water_equipment = models.CharField(
-        verbose_name="専有部給水設備", max_length=32, blank=True, null=True
-    )
-    public_water_equipment = models.CharField(
-        verbose_name="共用部給水設備", max_length=32, blank=True, null=True
-    )
-    private_drainage_equipment = models.CharField(
-        verbose_name="専有部縦排水管", max_length=32, blank=True, null=True
-    )
-    public_drainage_equipment = models.CharField(
-        verbose_name="共用部縦排水管", max_length=32, blank=True, null=True
-    )
+    private_water_equipment = models.CharField(verbose_name="専有部給水設備", max_length=32, blank=True, null=True)
+    public_water_equipment = models.CharField(verbose_name="共用部給水設備", max_length=32, blank=True, null=True)
+    private_drainage_equipment = models.CharField(verbose_name="専有部縦排水管", max_length=32, blank=True, null=True)
+    public_drainage_equipment = models.CharField(verbose_name="共用部縦排水管", max_length=32, blank=True, null=True)
     trunk_room = models.CharField(verbose_name="トランクルーム", max_length=32, blank=True, null=True)
     delivery_box = models.CharField(verbose_name="宅配ボックス", max_length=32, blank=True, null=True)
     network = models.CharField(verbose_name="インターネット", max_length=32, blank=True, null=True)
     entrance = models.CharField(verbose_name="共用部エントランス", max_length=32, blank=True, null=True)
     security = models.CharField(verbose_name="防犯カメラ", max_length=32, blank=True, null=True)
+    bulky_garbage_area = models.CharField(verbose_name="粗大ゴミ置き場", max_length=32, blank=True, null=True)
 
     def __str__(self):
         return self.name
